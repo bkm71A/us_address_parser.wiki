@@ -1,4 +1,4 @@
-Welcome to the us_address_parser wiki!
+Welcome to the US Address Parser wiki!
 
 For usage - see UsAddressParserTest.java unit test.
 
